@@ -1,0 +1,1 @@
+import"./vendor-CcjScWfl.js";import{Bt as e,Gt as t,Ht as n,Ut as r,Vt as i,Wt as a}from"./index-C2N3CnMX.js";export{r as getAllProducts,t as updateProduct};

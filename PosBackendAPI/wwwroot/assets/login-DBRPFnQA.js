@@ -1,0 +1,1 @@
+import{Kt as e}from"./index-C2N3CnMX.js";const t={login:async t=>{try{let n=await e.post(`/Login`,t);return n.data?.data||n.data}catch(e){throw console.error(`[Login API] login failed:`,e.message),e}}};export{t};

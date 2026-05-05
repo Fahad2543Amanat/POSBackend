@@ -1,0 +1,6 @@
+@PosBackendAPI_HostAddress = http://localhost:5008
+
+GET {{PosBackendAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,585 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\POS-images\\apple-airpods-2.webp",
+      "PackagePath": "staticwebassets\\POS-images\\apple-airpods-2.webp"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\POS-images\\apple-watch.webp",
+      "PackagePath": "staticwebassets\\POS-images\\apple-watch.webp"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\POS-images\\blue-shoes.webp",
+      "PackagePath": "staticwebassets\\POS-images\\blue-shoes.webp"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\POS-images\\bracelet.webp",
+      "PackagePath": "staticwebassets\\POS-images\\bracelet.webp"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\POS-images\\brown-shoes.webp",
+      "PackagePath": "staticwebassets\\POS-images\\brown-shoes.webp"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\POS-images\\charger-cable.webp",
+      "PackagePath": "staticwebassets\\POS-images\\charger-cable.webp"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\POS-images\\cheese-snack.webp",
+      "PackagePath": "staticwebassets\\POS-images\\cheese-snack.webp"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\POS-images\\iphone-13.webp",
+      "PackagePath": "staticwebassets\\POS-images\\iphone-13.webp"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\POS-images\\kitchen-mixer.webp",
+      "PackagePath": "staticwebassets\\POS-images\\kitchen-mixer.webp"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\POS-images\\laptop.webp",
+      "PackagePath": "staticwebassets\\POS-images\\laptop.webp"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\POS-images\\orange-bottle.webp",
+      "PackagePath": "staticwebassets\\POS-images\\orange-bottle.webp"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\POS-images\\perfume.webp",
+      "PackagePath": "staticwebassets\\POS-images\\perfume.webp"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\POS-images\\pixelcrafter-camera.webp",
+      "PackagePath": "staticwebassets\\POS-images\\pixelcrafter-camera.webp"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\POS-images\\realme-8-pro.webp",
+      "PackagePath": "staticwebassets\\POS-images\\realme-8-pro.webp"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\POS-images\\vacuum-cleaner.webp",
+      "PackagePath": "staticwebassets\\POS-images\\vacuum-cleaner.webp"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\POS-images\\yeti-flask.webp",
+      "PackagePath": "staticwebassets\\POS-images\\yeti-flask.webp"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\ArchivedProducts-BVvNd3DN.js",
+      "PackagePath": "staticwebassets\\assets\\ArchivedProducts-BVvNd3DN.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\Attendance-Dj8nFmq-.js",
+      "PackagePath": "staticwebassets\\assets\\Attendance-Dj8nFmq-.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\Brands-C2NwfkMO.js",
+      "PackagePath": "staticwebassets\\assets\\Brands-C2NwfkMO.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\Category--wkEQEJD.js",
+      "PackagePath": "staticwebassets\\assets\\Category--wkEQEJD.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\CreateProduct-npBP9JPA.js",
+      "PackagePath": "staticwebassets\\assets\\CreateProduct-npBP9JPA.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\Customers-_tQ1F7kB.js",
+      "PackagePath": "staticwebassets\\assets\\Customers-_tQ1F7kB.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\Dashboard-DfG7w9kU.js",
+      "PackagePath": "staticwebassets\\assets\\Dashboard-DfG7w9kU.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\Employees-Ca-mT9-m.js",
+      "PackagePath": "staticwebassets\\assets\\Employees-Ca-mT9-m.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\ExpenseCategory-BPHet1uv.js",
+      "PackagePath": "staticwebassets\\assets\\ExpenseCategory-BPHet1uv.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\ExpenseReport-Q0_AdfN7.js",
+      "PackagePath": "staticwebassets\\assets\\ExpenseReport-Q0_AdfN7.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\Expenses-4uy7zFld.js",
+      "PackagePath": "staticwebassets\\assets\\Expenses-4uy7zFld.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\ExpiredProducts-BD21NHrD.js",
+      "PackagePath": "staticwebassets\\assets\\ExpiredProducts-BD21NHrD.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\FileSaver.min-CCWm1G_p.js",
+      "PackagePath": "staticwebassets\\assets\\FileSaver.min-CCWm1G_p.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\FinancialOverview-DOWqTUEr.js",
+      "PackagePath": "staticwebassets\\assets\\FinancialOverview-DOWqTUEr.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\FinancialOverview-xNjoAsGl.js",
+      "PackagePath": "staticwebassets\\assets\\FinancialOverview-xNjoAsGl.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\ForgotPassword-DkmMUYlI.js",
+      "PackagePath": "staticwebassets\\assets\\ForgotPassword-DkmMUYlI.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\Ledgers-DR1QmTbJ.js",
+      "PackagePath": "staticwebassets\\assets\\Ledgers-DR1QmTbJ.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\Login-DrlcRnBV.js",
+      "PackagePath": "staticwebassets\\assets\\Login-DrlcRnBV.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\LowStockProducts-C66CLzkU.js",
+      "PackagePath": "staticwebassets\\assets\\LowStockProducts-C66CLzkU.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\LowStockProducts-PTEGULsB.js",
+      "PackagePath": "staticwebassets\\assets\\LowStockProducts-PTEGULsB.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\LowStocks-2K6LSvLW.js",
+      "PackagePath": "staticwebassets\\assets\\LowStocks-2K6LSvLW.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\MonthlyBreakdownModal-512Z4XW7.js",
+      "PackagePath": "staticwebassets\\assets\\MonthlyBreakdownModal-512Z4XW7.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\MonthlyBreakdownModal-DkZ90Mzy.js",
+      "PackagePath": "staticwebassets\\assets\\MonthlyBreakdownModal-DkZ90Mzy.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\OtpVerification-yynAJw1r.js",
+      "PackagePath": "staticwebassets\\assets\\OtpVerification-yynAJw1r.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\OverallInformation-D6axbMB4.js",
+      "PackagePath": "staticwebassets\\assets\\OverallInformation-D6axbMB4.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\OverallInformation-O_q8Trpf.js",
+      "PackagePath": "staticwebassets\\assets\\OverallInformation-O_q8Trpf.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\POS-DqOB9sI9.js",
+      "PackagePath": "staticwebassets\\assets\\POS-DqOB9sI9.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\Permissions-BcGkgdgf.js",
+      "PackagePath": "staticwebassets\\assets\\Permissions-BcGkgdgf.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\ProductFinancialCard-D9UV108e.js",
+      "PackagePath": "staticwebassets\\assets\\ProductFinancialCard-D9UV108e.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\ProductFinancialCard-c79ygt9b.js",
+      "PackagePath": "staticwebassets\\assets\\ProductFinancialCard-c79ygt9b.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\ProductPerformanceModal-BWUinKEA.js",
+      "PackagePath": "staticwebassets\\assets\\ProductPerformanceModal-BWUinKEA.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\ProductPerformanceModal-BsYeAOLW.js",
+      "PackagePath": "staticwebassets\\assets\\ProductPerformanceModal-BsYeAOLW.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\Profile-CMIBL5ZG.js",
+      "PackagePath": "staticwebassets\\assets\\Profile-CMIBL5ZG.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\PurchaseHistory-BO7LX8gQ.js",
+      "PackagePath": "staticwebassets\\assets\\PurchaseHistory-BO7LX8gQ.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\PurchaseReport-DgvnA_KB.js",
+      "PackagePath": "staticwebassets\\assets\\PurchaseReport-DgvnA_KB.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\PurchaseReturn-mtThHCvc.js",
+      "PackagePath": "staticwebassets\\assets\\PurchaseReturn-mtThHCvc.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\PurchaseReturnHistory-BcPx6HT1.js",
+      "PackagePath": "staticwebassets\\assets\\PurchaseReturnHistory-BcPx6HT1.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\PurchaseStock-wvzAQRRC.js",
+      "PackagePath": "staticwebassets\\assets\\PurchaseStock-wvzAQRRC.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\RecentPlanExpired-BWbmNkFq.js",
+      "PackagePath": "staticwebassets\\assets\\RecentPlanExpired-BWbmNkFq.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\RecentPlanExpired-TH9TpkJN.js",
+      "PackagePath": "staticwebassets\\assets\\RecentPlanExpired-TH9TpkJN.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\RecentSales-BrMk0E2v.js",
+      "PackagePath": "staticwebassets\\assets\\RecentSales-BrMk0E2v.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\RecentSales-CbWgbaiQ.js",
+      "PackagePath": "staticwebassets\\assets\\RecentSales-CbWgbaiQ.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\RecentTransactions-CNdWfe6p.js",
+      "PackagePath": "staticwebassets\\assets\\RecentTransactions-CNdWfe6p.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\RecentTransactions-DOO_RcVx.js",
+      "PackagePath": "staticwebassets\\assets\\RecentTransactions-DOO_RcVx.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\RecentTransactions-DaewN53o.js",
+      "PackagePath": "staticwebassets\\assets\\RecentTransactions-DaewN53o.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\RecentTransactions-DmCpt1t8.js",
+      "PackagePath": "staticwebassets\\assets\\RecentTransactions-DmCpt1t8.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\RecentlyRegistered-DoEVN54K.js",
+      "PackagePath": "staticwebassets\\assets\\RecentlyRegistered-DoEVN54K.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\RecentlyRegistered-Dx0uGCuW.js",
+      "PackagePath": "staticwebassets\\assets\\RecentlyRegistered-Dx0uGCuW.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\ResetPassword-xuRr54xe.js",
+      "PackagePath": "staticwebassets\\assets\\ResetPassword-xuRr54xe.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\ResetSuccess-BGznWyJ3.js",
+      "PackagePath": "staticwebassets\\assets\\ResetSuccess-BGznWyJ3.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\RevenueChart-Dew_Yg6y.js",
+      "PackagePath": "staticwebassets\\assets\\RevenueChart-Dew_Yg6y.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\RevenueChart-Dq5fvKOW.js",
+      "PackagePath": "staticwebassets\\assets\\RevenueChart-Dq5fvKOW.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\RolePermissions-DPAtfMio.js",
+      "PackagePath": "staticwebassets\\assets\\RolePermissions-DPAtfMio.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\Roles-D3j_FQKA.js",
+      "PackagePath": "staticwebassets\\assets\\Roles-D3j_FQKA.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\SaleReturn-DfFD1mKO.js",
+      "PackagePath": "staticwebassets\\assets\\SaleReturn-DfFD1mKO.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\SaleReturnHistory-Bf6Z1KOT.js",
+      "PackagePath": "staticwebassets\\assets\\SaleReturnHistory-Bf6Z1KOT.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\SalesHistory-Cd51mGeq.js",
+      "PackagePath": "staticwebassets\\assets\\SalesHistory-Cd51mGeq.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\SalesPurchaseChart-D8s6PP5f.js",
+      "PackagePath": "staticwebassets\\assets\\SalesPurchaseChart-D8s6PP5f.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\SalesPurchaseChart-DoODyPMX.js",
+      "PackagePath": "staticwebassets\\assets\\SalesPurchaseChart-DoODyPMX.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\SalesReport-D_4jkIoc.js",
+      "PackagePath": "staticwebassets\\assets\\SalesReport-D_4jkIoc.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\SalesStatistics-7pSkQQax.js",
+      "PackagePath": "staticwebassets\\assets\\SalesStatistics-7pSkQQax.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\SalesStatistics-nZo9yfPE.js",
+      "PackagePath": "staticwebassets\\assets\\SalesStatistics-nZo9yfPE.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\SellingType-DIrQfbN6.js",
+      "PackagePath": "staticwebassets\\assets\\SellingType-DIrQfbN6.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\Settings-F_GGWson.js",
+      "PackagePath": "staticwebassets\\assets\\Settings-F_GGWson.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\StockAdjustment-DE_l2xCJ.js",
+      "PackagePath": "staticwebassets\\assets\\StockAdjustment-DE_l2xCJ.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\StockAdjustmentHistory-BL1DI61E.js",
+      "PackagePath": "staticwebassets\\assets\\StockAdjustmentHistory-BL1DI61E.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\Store-BuDH9-Cd.js",
+      "PackagePath": "staticwebassets\\assets\\Store-BuDH9-Cd.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\SubCategory-2Ry5D8Ms.js",
+      "PackagePath": "staticwebassets\\assets\\SubCategory-2Ry5D8Ms.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\SuperAdmin-PeNp1m_I.js",
+      "PackagePath": "staticwebassets\\assets\\SuperAdmin-PeNp1m_I.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\SupplierOrderSchedule-CiFHEMO6.js",
+      "PackagePath": "staticwebassets\\assets\\SupplierOrderSchedule-CiFHEMO6.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\SupplierOrderSchedule-DWMtqBjz.js",
+      "PackagePath": "staticwebassets\\assets\\SupplierOrderSchedule-DWMtqBjz.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\Suppliers-BDXnLtRC.js",
+      "PackagePath": "staticwebassets\\assets\\Suppliers-BDXnLtRC.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\TopCategories-2tjuExE-.js",
+      "PackagePath": "staticwebassets\\assets\\TopCategories-2tjuExE-.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\TopCategories-NA7H2kgC.js",
+      "PackagePath": "staticwebassets\\assets\\TopCategories-NA7H2kgC.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\TopCustomers-BdHDmKvA.js",
+      "PackagePath": "staticwebassets\\assets\\TopCustomers-BdHDmKvA.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\TopCustomers-Y5V8hLXt.js",
+      "PackagePath": "staticwebassets\\assets\\TopCustomers-Y5V8hLXt.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\TopSellingProducts-OTHwNH4S.js",
+      "PackagePath": "staticwebassets\\assets\\TopSellingProducts-OTHwNH4S.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\TopSellingProducts-hvgHaakH.js",
+      "PackagePath": "staticwebassets\\assets\\TopSellingProducts-hvgHaakH.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\TopStoresChart-DYlJ41ra.js",
+      "PackagePath": "staticwebassets\\assets\\TopStoresChart-DYlJ41ra.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\TopStoresChart-DmEJPEhC.js",
+      "PackagePath": "staticwebassets\\assets\\TopStoresChart-DmEJPEhC.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\Units-CLhKj3KF.js",
+      "PackagePath": "staticwebassets\\assets\\Units-CLhKj3KF.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\Users-BfrBcQV8.js",
+      "PackagePath": "staticwebassets\\assets\\Users-BfrBcQV8.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\ViewProducts-CyVGGL_H.js",
+      "PackagePath": "staticwebassets\\assets\\ViewProducts-CyVGGL_H.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\Warehouse-Bck7x39h.js",
+      "PackagePath": "staticwebassets\\assets\\Warehouse-Bck7x39h.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\animation-vendor-CqMRGghV.js",
+      "PackagePath": "staticwebassets\\assets\\animation-vendor-CqMRGghV.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\authSchema-DY5b1-l1.js",
+      "PackagePath": "staticwebassets\\assets\\authSchema-DY5b1-l1.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\chart-vendor-DE39I3VB.js",
+      "PackagePath": "staticwebassets\\assets\\chart-vendor-DE39I3VB.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\excel-vendor-C8AQ7BLP.js",
+      "PackagePath": "staticwebassets\\assets\\excel-vendor-C8AQ7BLP.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\excelReportGenerator-Du9hV3_s.js",
+      "PackagePath": "staticwebassets\\assets\\excelReportGenerator-Du9hV3_s.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\exceljs.min-BIoZNPX3.js",
+      "PackagePath": "staticwebassets\\assets\\exceljs.min-BIoZNPX3.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\expenses-DrR-MGac.js",
+      "PackagePath": "staticwebassets\\assets\\expenses-DrR-MGac.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\history-DvqRwR8g.js",
+      "PackagePath": "staticwebassets\\assets\\history-DvqRwR8g.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\html2canvas-cJNMLtJF.js",
+      "PackagePath": "staticwebassets\\assets\\html2canvas-cJNMLtJF.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\index-BSTW0lOG.css",
+      "PackagePath": "staticwebassets\\assets\\index-BSTW0lOG.css"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\index-C2N3CnMX.js",
+      "PackagePath": "staticwebassets\\assets\\index-C2N3CnMX.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\index.es-DSM_n3zP.js",
+      "PackagePath": "staticwebassets\\assets\\index.es-DSM_n3zP.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\jspdf.es.min-2v0A4M27.js",
+      "PackagePath": "staticwebassets\\assets\\jspdf.es.min-2v0A4M27.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\jspdf.plugin.autotable-c-q98Jiu.js",
+      "PackagePath": "staticwebassets\\assets\\jspdf.plugin.autotable-c-q98Jiu.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\login-DBRPFnQA.js",
+      "PackagePath": "staticwebassets\\assets\\login-DBRPFnQA.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\logo-C5vIJJ41.webp",
+      "PackagePath": "staticwebassets\\assets\\logo-C5vIJJ41.webp"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\pdf-vendor-BQHxUWJU.js",
+      "PackagePath": "staticwebassets\\assets\\pdf-vendor-BQHxUWJU.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\people-YGLDC7-M.js",
+      "PackagePath": "staticwebassets\\assets\\people-YGLDC7-M.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\products-B_CNT-Hy.js",
+      "PackagePath": "staticwebassets\\assets\\products-B_CNT-Hy.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\products-DYUCFFne.js",
+      "PackagePath": "staticwebassets\\assets\\products-DYUCFFne.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\purify.es-B7vYjVWF.js",
+      "PackagePath": "staticwebassets\\assets\\purify.es-B7vYjVWF.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\react-vendor-muONsVN9.js",
+      "PackagePath": "staticwebassets\\assets\\react-vendor-muONsVN9.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\receiptUtils-BEyRQ7gO.js",
+      "PackagePath": "staticwebassets\\assets\\receiptUtils-BEyRQ7gO.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\reports-CSME-SS6.js",
+      "PackagePath": "staticwebassets\\assets\\reports-CSME-SS6.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\roles-H3megN-y.js",
+      "PackagePath": "staticwebassets\\assets\\roles-H3megN-y.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\rolldown-runtime-Cb2Vi1zU.js",
+      "PackagePath": "staticwebassets\\assets\\rolldown-runtime-Cb2Vi1zU.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\tableConfigs-CX_KQxeK.js",
+      "PackagePath": "staticwebassets\\assets\\tableConfigs-CX_KQxeK.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\useEmployees-BFQguVei.js",
+      "PackagePath": "staticwebassets\\assets\\useEmployees-BFQguVei.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\usePermissions-CFXpvZNa.js",
+      "PackagePath": "staticwebassets\\assets\\usePermissions-CFXpvZNa.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\usePosSettings-DgDgR_wR.js",
+      "PackagePath": "staticwebassets\\assets\\usePosSettings-DgDgR_wR.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\useRoles-D1RJT3W6.js",
+      "PackagePath": "staticwebassets\\assets\\useRoles-D1RJT3W6.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\useSellingTypes-DoI8DVvr.js",
+      "PackagePath": "staticwebassets\\assets\\useSellingTypes-DoI8DVvr.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\useStockAdjustmentApi-DFehKxbE.js",
+      "PackagePath": "staticwebassets\\assets\\useStockAdjustmentApi-DFehKxbE.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\useSubcategories-BT_pkbLY.js",
+      "PackagePath": "staticwebassets\\assets\\useSubcategories-BT_pkbLY.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\useUnits-BVfyH3yl.js",
+      "PackagePath": "staticwebassets\\assets\\useUnits-BVfyH3yl.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\user-CHslfhPG.js",
+      "PackagePath": "staticwebassets\\assets\\user-CHslfhPG.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\assets\\vendor-CcjScWfl.js",
+      "PackagePath": "staticwebassets\\assets\\vendor-CcjScWfl.js"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\logo-header.webp",
+      "PackagePath": "staticwebassets\\logo-header.webp"
+    },
+    {
+      "Id": "D:\\CodeSyncLab\\PosBackendAPI\\PosBackendAPI\\wwwroot\\logo.webp",
+      "PackagePath": "staticwebassets\\logo.webp"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.PosBackendAPI.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.PosBackendAPI.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.build.PosBackendAPI.props",
+      "PackagePath": "build\\PosBackendAPI.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.PosBackendAPI.props",
+      "PackagePath": "buildMultiTargeting\\PosBackendAPI.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.buildTransitive.PosBackendAPI.props",
+      "PackagePath": "buildTransitive\\PosBackendAPI.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
